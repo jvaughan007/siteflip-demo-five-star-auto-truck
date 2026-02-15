@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://five-star-auto-truck.siteflip.dev/sitemap.xml
